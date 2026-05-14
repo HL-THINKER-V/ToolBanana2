@@ -1,0 +1,1 @@
+try{chrome.sidePanel.setPanelBehavior({openPanelOnActionClick:!0}).catch(e=>console.error("SidePanel behavior error:",e)),chrome.action.onClicked.addListener(e=>{e.id&&chrome.sidePanel.open({tabId:e.id}).catch(r=>console.error("Open sidePanel error:",r))})}catch(e){console.error("Background script initialization error:",e)}
